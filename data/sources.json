@@ -15,16 +15,23 @@
   "slug": "aristanetworks"
  },
  {
-  "company": "BlackRock India",
+  "company": "Blackstone India",
   "type": "workday",
-  "host": "blackrock.wd1.myworkdayjobs.com",
-  "tenant": "blackrock",
-  "site": "BlackRock_Professional"
+  "host": "blackstone.wd1.myworkdayjobs.com",
+  "tenant": "blackstone",
+  "site": "Blackstone_Careers"
  },
  {
   "company": "Cloudflare India",
   "type": "greenhouse",
   "slug": "cloudflare"
+ },
+ {
+  "company": "CrowdStrike India",
+  "type": "workday",
+  "host": "crowdstrike.wd5.myworkdayjobs.com",
+  "tenant": "crowdstrike",
+  "site": "crowdstrikecareers"
  },
  {
   "company": "Druva",
@@ -37,13 +44,6 @@
   "slug": "endava"
  },
  {
-  "company": "F5 Networks India",
-  "type": "workday",
-  "host": "ffive.wd5.myworkdayjobs.com",
-  "tenant": "ffive",
-  "site": "f5jobs"
- },
- {
   "company": "Freecharge",
   "type": "smartrecruiters",
   "slug": "freecharge"
@@ -52,13 +52,6 @@
   "company": "Freshworks",
   "type": "smartrecruiters",
   "slug": "freshworks"
- },
- {
-  "company": "GSK India",
-  "type": "workday",
-  "host": "gsk.wd5.myworkdayjobs.com",
-  "tenant": "gsk",
-  "site": "GSKCareers"
  },
  {
   "company": "Groww",
@@ -71,13 +64,6 @@
   "slug": "highradius"
  },
  {
-  "company": "Illumina India",
-  "type": "workday",
-  "host": "illumina.wd1.myworkdayjobs.com",
-  "tenant": "illumina",
-  "site": "illumina-careers"
- },
- {
   "company": "Ixigo",
   "type": "smartrecruiters",
   "slug": "ixigo"
@@ -88,20 +74,6 @@
   "host": "jpmc.fa.oraclecloud.com",
   "site": "CX_1001",
   "sticky": true
- },
- {
-  "company": "Johnson & Johnson India",
-  "type": "workday",
-  "host": "jj.wd5.myworkdayjobs.com",
-  "tenant": "jj",
-  "site": "JJ"
- },
- {
-  "company": "Kimberly-Clark India",
-  "type": "workday",
-  "host": "kimberlyclark.wd1.myworkdayjobs.com",
-  "tenant": "kimberlyclark",
-  "site": "GLOBAL"
  },
  {
   "company": "Lendingkart",
@@ -125,13 +97,6 @@
   "host": "apply.careers.microsoft.com",
   "domain": "microsoft.com",
   "sticky": true
- },
- {
-  "company": "Morgan Stanley India",
-  "type": "workday",
-  "host": "ms.wd5.myworkdayjobs.com",
-  "tenant": "ms",
-  "site": "External"
  },
  {
   "company": "Narayana Health",
@@ -179,9 +144,11 @@
   "slug": "renesaselectronics"
  },
  {
-  "company": "ServiceNow India",
-  "type": "smartrecruiters",
-  "slug": "servicenow"
+  "company": "Salesforce India",
+  "type": "workday",
+  "host": "salesforce.wd12.myworkdayjobs.com",
+  "tenant": "salesforce",
+  "site": "External_Career_Site"
  },
  {
   "company": "Sigmoid",
@@ -207,6 +174,13 @@
   "company": "Swiggy",
   "type": "smartrecruiters",
   "slug": "swiggy"
+ },
+ {
+  "company": "Syneos Health India",
+  "type": "workday",
+  "host": "syneoshealth.wd12.myworkdayjobs.com",
+  "tenant": "syneoshealth",
+  "site": "Syneos_Health_External_Site"
  },
  {
   "company": "Thoughtworks India",
